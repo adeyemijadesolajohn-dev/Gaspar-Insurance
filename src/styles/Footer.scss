@@ -1,0 +1,104 @@
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 13.5px;
+  padding: 3.5% 7% 2%;
+  transition: all 0.2s ease-in-out;
+
+  .footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5px;
+    color: var(--primary-color);
+    transition: all 0.2s ease-in-out;
+
+    .footer-title {
+      font-size: 13.5px;
+      font-weight: 1000;
+      transition: all 0.2s ease-in-out;
+    }
+
+    .footer-description {
+      width: 20%;
+      font-size: 12px;
+      line-height: 1.35;
+      transition: all 0.2s ease-in-out;
+
+      .footer-email {
+        font-weight: 700;
+        color: var(--primary-color);
+        transition: all 0.2s ease-in-out;
+
+        &:hover {
+          color: var(--tertiary-color);
+          transition: all 0.2s ease-in-out;
+        }
+      }
+    }
+  }
+
+  .footer-follow {
+    display: flex;
+    gap: 1.35%;
+    margin-top: 3.5px;
+    color: var(--primary-color);
+    transition: all 0.2s ease-in-out;
+
+    .footer-text {
+      font-size: 12px;
+      font-weight: 1000;
+      transition: all 0.2s ease-in-out;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 35%;
+      transition: all 0.2s ease-in-out;
+
+      .footer-social-link {
+        color: var(--primary-color);
+        font-size: 15px;
+        transition: all 0.2s ease-in-out;
+
+        &:hover {
+          color: var(--tertiary-color);
+          transform: scale(1.35);
+          transition: all 0.2s ease-in-out;
+        }
+
+        .footer-icon {
+          display: block;
+          transition: all 0.2s ease-in-out;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .footer-container {
+    gap: 13.5px;
+    padding: 3.5% 7% 2%;
+    transition: all 0.2s ease-in-out;
+
+    .footer-content {
+      text-align: left;
+      justify-content: flex-start;
+      align-items: flex-start;
+      gap: 7px;
+      transition: all 0.2s ease-in-out;
+
+      .footer-description {
+        width: 100%;
+        transition: all 0.2s ease-in-out;
+      }
+    }
+
+    .footer-follow {
+      gap: 13.5px;
+      margin-block: 35px;
+      transition: all 0.2s ease-in-out;
+    }
+  }
+}

@@ -1,0 +1,22 @@
+:root {
+  --primary-color: #122432;
+  --secondary-color: #f8f9fb;
+  --tertiary-color: #feb648;
+  --background-color: #ecf0f3;
+  --button-color: #2a3845;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background-color: var(--background-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}

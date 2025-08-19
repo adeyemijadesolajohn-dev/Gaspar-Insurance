@@ -1,0 +1,34 @@
+$ball-size-one: 350px;
+$ball-size-two: $ball-size-one * 2;
+
+.background-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.ball {
+  position: absolute;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.ball-one {
+  width: $ball-size-one;
+  height: $ball-size-one;
+  background: var(--tertiary-color);
+}
+
+.ball-two {
+  width: $ball-size-two;
+  height: $ball-size-two;
+  background: var(--primary-color);
+}
+
+.ball.colliding {
+  background-color: var(--secondary-color);
+}

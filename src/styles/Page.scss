@@ -1,0 +1,23 @@
+.page-container {
+  position: relative;
+  width: 70vw;
+  height: 90vh;
+  background-color: var(--secondary-color);
+  box-shadow: 20px 20px 35px 3.5px rgba(0, 0, 0, 0.2);
+  -webkit-box-shadow: 20px 20px 35px 3.5px rgba(0, 0, 0, 0.2);
+  -moz-box-shadow: 20px 20px 35px 3.5px rgba(0, 0, 0, 0.2);
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-color: var(--primary-color) var(--tertiary-color);
+  scrollbar-width: thin;
+  transition: all 0.2s ease-in-out;
+}
+
+@media screen and (max-width: 1024px) {
+  .page-container {
+    background-color: white;
+    transition: all 0.2s ease-in-out;
+    border: 2px solid var(--tertiary-color);
+    border-radius: 7px;
+  }
+}
